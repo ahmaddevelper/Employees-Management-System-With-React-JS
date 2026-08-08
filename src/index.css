@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: china;
+  src: url(./Font/NeueMachina-Light.otf);
+}
+
+@font-face {
+  font-family: china2;
+  src: url(./Font/Poppins-Regular.ttf);
+}
+
+@theme {
+  --font-NeueMachina: china;
+  --font-Poppins: china2
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+}
+
+#TaskList::-webkit-scrollbar {
+  display: none;
+}
+
+#Div::-webkit-scrollbar {
+  display: none;
+}
+#flex::-webkit-scrollbar{
+  display: none;
+}
+#Admin_Dashboard::-webkit-scrollbar{
+  display: none;
+}
